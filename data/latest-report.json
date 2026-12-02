@@ -1,11 +1,13 @@
 {
-  "generated_at": "2026-12-01T02:14:42.207898+00:00",
+  "generated_at": "2026-12-02T02:41:48.399420+00:00",
   "sources_checked": 3,
-  "signals_seen": 0,
-  "new_signals": 0,
-  "categories": {},
+  "signals_seen": 1,
+  "new_signals": 1,
+  "categories": {
+    "foreign": 1
+  },
   "source_counts": {
-    "MedUnited": 0,
+    "MedUnited": 1,
     "DoshanbehayeDarouei": 0,
     "IFDANA": null
   },
@@ -16,6 +18,14 @@
       "error": "timed out"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "title": "سازمان TGA استرالیا | اطلاع‌رسانی کمبود داروی periciazine",
+      "url": "https://medunited.ir/archive/2026-12-01/#i-ac61c17b",
+      "source": "MedUnited",
+      "category": "foreign",
+      "reason": "خبر درباره کشور دیگری است"
+    }
+  ],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
