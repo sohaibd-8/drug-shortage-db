@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T07:40:06.321828+00:00",
+  "generated_at": "2026-12-06T20:35:58.920737+00:00",
   "sources_checked": 3,
-  "signals_seen": 3,
+  "signals_seen": 4,
   "new_signals": 1,
   "categories": {
     "context": 1
   },
   "source_counts": {
-    "MedUnited": 2,
+    "MedUnited": 3,
     "DoshanbehayeDarouei": 1,
     "IFDANA": null
   },
@@ -20,8 +20,8 @@
   ],
   "items": [
     {
-      "title": "پیامدهای تأخیر در اصلاح قیمت دارو برای نظام سلامت",
-      "url": "https://medunited.ir/news/اصلاح-قیمت-دارو-در-خدمت-اهداف-نظام-سلامت-ce1e684d/",
+      "title": "توصیه به استفاده مردان مبتلا به سرطان پروستات از چسب‌های استروژن",
+      "url": "https://medunited.ir/archive/2026-12-06/#i-cb375715",
       "source": "MedUnited",
       "category": "context",
       "reason": "کمبود در عنوان خبر مطرح نشده است"
