@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-05T20:34:11.219178+00:00",
+  "generated_at": "2026-12-06T07:40:06.321828+00:00",
   "sources_checked": 3,
   "signals_seen": 3,
-  "new_signals": 2,
+  "new_signals": 1,
   "categories": {
-    "context": 2
+    "context": 1
   },
   "source_counts": {
     "MedUnited": 2,
@@ -20,16 +20,9 @@
   ],
   "items": [
     {
-      "title": "ضرورت اصلاح و تعدیل قیمت دارو و صیانت از تأمین پایدار",
-      "url": "https://medunited.ir/archive/2026-12-05/#i-25ac958a",
+      "title": "پیامدهای تأخیر در اصلاح قیمت دارو برای نظام سلامت",
+      "url": "https://medunited.ir/news/اصلاح-قیمت-دارو-در-خدمت-اهداف-نظام-سلامت-ce1e684d/",
       "source": "MedUnited",
-      "category": "context",
-      "reason": "کمبود در عنوان خبر مطرح نشده است"
-    },
-    {
-      "title": "ضرورت اصلاح و تعدیل قیمت دارو و صیانت از پایداری نظام تأمین دارویی کشور",
-      "url": "https://doshanbehayedarouei.ir/pharma/33047/",
-      "source": "DoshanbehayeDarouei",
       "category": "context",
       "reason": "کمبود در عنوان خبر مطرح نشده است"
     }
