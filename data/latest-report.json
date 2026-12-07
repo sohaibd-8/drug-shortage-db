@@ -1,14 +1,12 @@
 {
-  "generated_at": "2026-12-06T20:35:58.920737+00:00",
+  "generated_at": "2026-12-07T08:20:25.736606+00:00",
   "sources_checked": 3,
-  "signals_seen": 4,
-  "new_signals": 1,
-  "categories": {
-    "context": 1
-  },
+  "signals_seen": 3,
+  "new_signals": 0,
+  "categories": {},
   "source_counts": {
     "MedUnited": 3,
-    "DoshanbehayeDarouei": 1,
+    "DoshanbehayeDarouei": 0,
     "IFDANA": null
   },
   "fallback_sources": [],
@@ -18,14 +16,6 @@
       "error": "timed out"
     }
   ],
-  "items": [
-    {
-      "title": "توصیه به استفاده مردان مبتلا به سرطان پروستات از چسب‌های استروژن",
-      "url": "https://medunited.ir/archive/2026-12-06/#i-cb375715",
-      "source": "MedUnited",
-      "category": "context",
-      "reason": "کمبود در عنوان خبر مطرح نشده است"
-    }
-  ],
+  "items": [],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
