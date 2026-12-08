@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-12-08T02:06:10.839892+00:00",
+  "generated_at": "2026-12-08T18:34:55.270202+00:00",
   "sources_checked": 3,
-  "signals_seen": 5,
-  "new_signals": 1,
-  "categories": {
-    "review": 1
-  },
+  "signals_seen": 2,
+  "new_signals": 0,
+  "categories": {},
   "source_counts": {
-    "MedUnited": 3,
+    "MedUnited": 0,
     "DoshanbehayeDarouei": 2,
     "IFDANA": null
   },
@@ -18,14 +16,6 @@
       "error": "timed out"
     }
   ],
-  "items": [
-    {
-      "title": "نباید منتظر کمبود دارو بمانیم",
-      "url": "https://doshanbehayedarouei.ir/pharma/33121/",
-      "source": "DoshanbehayeDarouei",
-      "category": "review",
-      "reason": "خبر درباره کمبود است، اما داروی مشخصی در عنوان ندارد"
-    }
-  ],
+  "items": [],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
