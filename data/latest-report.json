@@ -1,21 +1,35 @@
 {
-  "generated_at": "2026-12-10T03:09:54.269962+00:00",
+  "generated_at": "2026-12-10T22:53:14.349036+00:00",
   "sources_checked": 3,
-  "signals_seen": 2,
-  "new_signals": 0,
-  "categories": {},
+  "signals_seen": 1,
+  "new_signals": 1,
+  "categories": {
+    "context": 1
+  },
   "source_counts": {
-    "MedUnited": 0,
-    "DoshanbehayeDarouei": 2,
+    "MedUnited": 1,
+    "DoshanbehayeDarouei": null,
     "IFDANA": null
   },
   "fallback_sources": [],
   "errors": [
     {
+      "source": "DoshanbehayeDarouei",
+      "error": "The read operation timed out"
+    },
+    {
       "source": "IFDANA",
       "error": "timed out"
     }
   ],
-  "items": [],
+  "items": [
+    {
+      "title": "استاندار کرمانشاه | تأکید بر تقویت اجرای پزشک خانواده و نظام ارجاع",
+      "url": "https://medunited.ir/archive/2026-12-10/#i-b8801613",
+      "source": "MedUnited",
+      "category": "context",
+      "reason": "کمبود در عنوان خبر مطرح نشده است"
+    }
+  ],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
