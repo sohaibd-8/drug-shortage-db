@@ -1,22 +1,19 @@
 {
-  "generated_at": "2026-12-10T22:53:14.349036+00:00",
+  "generated_at": "2026-12-11T15:13:16.442386+00:00",
   "sources_checked": 3,
-  "signals_seen": 1,
-  "new_signals": 1,
+  "signals_seen": 8,
+  "new_signals": 6,
   "categories": {
-    "context": 1
+    "context": 5,
+    "review": 1
   },
   "source_counts": {
-    "MedUnited": 1,
-    "DoshanbehayeDarouei": null,
+    "MedUnited": 7,
+    "DoshanbehayeDarouei": 1,
     "IFDANA": null
   },
   "fallback_sources": [],
   "errors": [
-    {
-      "source": "DoshanbehayeDarouei",
-      "error": "The read operation timed out"
-    },
     {
       "source": "IFDANA",
       "error": "timed out"
@@ -24,11 +21,46 @@
   ],
   "items": [
     {
-      "title": "استاندار کرمانشاه | تأکید بر تقویت اجرای پزشک خانواده و نظام ارجاع",
-      "url": "https://medunited.ir/archive/2026-12-10/#i-b8801613",
+      "title": "داروخانه‌ها | پرداخت ۱۰ هزار میلیارد تومان از مطالبات بخش خصوصی",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-1175ae1b",
       "source": "MedUnited",
       "category": "context",
       "reason": "کمبود در عنوان خبر مطرح نشده است"
+    },
+    {
+      "title": "کمیسیون بهداشت مجلس | سه مطالبه فوری برای جلوگیری از بحران دارویی",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-4a6903c5",
+      "source": "MedUnited",
+      "category": "context",
+      "reason": "کمبود در عنوان خبر مطرح نشده است"
+    },
+    {
+      "title": "سازمان غذا و دارو | پرسش‌های متوالی از پیرصالحی درباره کیفیت داروهای فوریتی",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-29a0b26e",
+      "source": "MedUnited",
+      "category": "context",
+      "reason": "کمبود در عنوان خبر مطرح نشده است"
+    },
+    {
+      "title": "فاکتور ۱۳ | واکنش مدیرکل دارو به عدم توزیع",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-e3bb81bb",
+      "source": "MedUnited",
+      "category": "context",
+      "reason": "کمبود در عنوان خبر مطرح نشده است"
+    },
+    {
+      "title": "مواد اولیه دارو | توقف ورود اقلام اعصاب و روان از هند",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-3f6b4a66",
+      "source": "MedUnited",
+      "category": "context",
+      "reason": "کمبود در عنوان خبر مطرح نشده است"
+    },
+    {
+      "title": "سازمان EMA | کمبود داروی Topamax در اروپا",
+      "url": "https://medunited.ir/archive/2026-12-11/#i-cb37915f",
+      "source": "MedUnited",
+      "category": "review",
+      "reason": "خبر درباره کمبود است، اما داروی مشخصی در عنوان ندارد"
     }
   ],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
