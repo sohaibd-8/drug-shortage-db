@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:31:40.118873+00:00",
+  "generated_at": "2026-12-13T21:44:11.490504+00:00",
   "sources_checked": 3,
   "signals_seen": 2,
   "new_signals": 0,
@@ -13,7 +13,7 @@
   "errors": [
     {
       "source": "IFDANA",
-      "error": "[Errno -3] Temporary failure in name resolution"
+      "error": "timed out"
     }
   ],
   "items": [],
