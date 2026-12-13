@@ -1,13 +1,11 @@
 {
-  "generated_at": "2026-12-12T09:39:42.507807+00:00",
+  "generated_at": "2026-12-13T04:31:40.118873+00:00",
   "sources_checked": 3,
-  "signals_seen": 9,
-  "new_signals": 1,
-  "categories": {
-    "review": 1
-  },
+  "signals_seen": 2,
+  "new_signals": 0,
+  "categories": {},
   "source_counts": {
-    "MedUnited": 8,
+    "MedUnited": 1,
     "DoshanbehayeDarouei": 1,
     "IFDANA": null
   },
@@ -15,17 +13,9 @@
   "errors": [
     {
       "source": "IFDANA",
-      "error": "timed out"
+      "error": "[Errno -3] Temporary failure in name resolution"
     }
   ],
-  "items": [
-    {
-      "title": "کمبود انسولین قلمی؛ انبارها پر و بیماران سرگردان داروخانه‌ها",
-      "url": "https://medunited.ir/archive/2026-12-12/#i-3a2cd60a",
-      "source": "MedUnited",
-      "category": "review",
-      "reason": "خبر درباره کمبود است، اما داروی مشخصی در عنوان ندارد"
-    }
-  ],
+  "items": [],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
