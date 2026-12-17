@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T05:57:10.914683+00:00",
+  "generated_at": "2026-12-17T13:12:56.135388+00:00",
   "sources_checked": 3,
-  "signals_seen": 2,
+  "signals_seen": 1,
   "new_signals": 0,
   "categories": {},
   "source_counts": {
     "MedUnited": 1,
-    "DoshanbehayeDarouei": 1,
+    "DoshanbehayeDarouei": 0,
     "IFDANA": null
   },
   "fallback_sources": [],
