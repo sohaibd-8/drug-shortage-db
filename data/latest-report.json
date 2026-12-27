@@ -1,37 +1,21 @@
 {
-  "generated_at": "2026-12-27T13:26:27.504268+00:00",
+  "generated_at": "2026-12-27T22:20:45.254162+00:00",
   "sources_checked": 3,
-  "signals_seen": 1,
-  "new_signals": 1,
-  "categories": {
-    "review": 1
-  },
+  "signals_seen": 0,
+  "new_signals": 0,
+  "categories": {},
   "source_counts": {
-    "MedUnited": null,
+    "MedUnited": 0,
     "DoshanbehayeDarouei": 0,
     "IFDANA": null
   },
-  "fallback_sources": [
-    "MedUnited"
-  ],
+  "fallback_sources": [],
   "errors": [
-    {
-      "source": "MedUnited",
-      "error": "CHECK constraint failed: status IN ('ok', 'error')"
-    },
     {
       "source": "IFDANA",
       "error": "timed out"
     }
   ],
-  "items": [
-    {
-      "title": "فرماندار زابل | کمبودی در تأمین دارو و تجهیزات وجود ندارد",
-      "url": "https://medunited.ir/archive/2026-12-27/#i-1e6ef713",
-      "source": "MedUnited",
-      "category": "review",
-      "reason": "خبر درباره کمبود است، اما داروی مشخصی در عنوان ندارد"
-    }
-  ],
+  "items": [],
   "note": "دسته‌بندی خودکار است و تأیید کمبود فعلی محسوب نمی‌شود."
 }
