@@ -1,16 +1,20 @@
 {
-  "generated_at": "2026-12-29T20:01:03.737467+00:00",
+  "generated_at": "2026-12-30T06:36:37.665506+00:00",
   "sources_checked": 3,
   "signals_seen": 0,
   "new_signals": 0,
   "categories": {},
   "source_counts": {
     "MedUnited": 0,
-    "DoshanbehayeDarouei": 0,
+    "DoshanbehayeDarouei": null,
     "IFDANA": null
   },
   "fallback_sources": [],
   "errors": [
+    {
+      "source": "DoshanbehayeDarouei",
+      "error": "Client error '418 ' for url 'https://doshanbehayedarouei.ir/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/418"
+    },
     {
       "source": "IFDANA",
       "error": "timed out"
